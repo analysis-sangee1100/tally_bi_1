@@ -1,0 +1,7 @@
+{
+  "name": "Tally BI Analytics Pro",
+  "description": "A sophisticated Business Intelligence dashboard for local Tally ERP data, featuring real-time KPI tracking, sales trends, and financial health monitoring.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
